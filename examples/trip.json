@@ -1,0 +1,20 @@
+{
+  "flights": [
+    {
+      "flight": "ZZ 123",
+      "from": "AAA",
+      "to": "BBB",
+      "departs": "2027-03-15T14:30+01:00",
+      "arrives": "2027-03-15T15:45+00:00",
+      "from_terminal": "1"
+    },
+    {
+      "flight": "ZZ 124",
+      "from": "BBB",
+      "to": "AAA",
+      "departs": "2027-03-19T09:10+00:00",
+      "arrives": "2027-03-19T12:20+01:00",
+      "gate_closes_minutes": 20
+    }
+  ]
+}

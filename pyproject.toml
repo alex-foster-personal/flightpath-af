@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "flightpath-af"
+version = "0.1.0"
+description = "Flight day brief, gate lookup and calendar timeline from a small itinerary file."
+readme = "README.md"
+license = "Apache-2.0"
+authors = [{ name = "Alex Foster" }]
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+flightpath-af = "flightpath_af.cli:main"
+
+[tool.setuptools]
+packages = ["flightpath_af"]

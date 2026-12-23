@@ -4,6 +4,8 @@ A command line tool that turns a small itinerary file into a flight day brief, a
 
 Started Mon 10 Aug 2026 as a private tool. This public copy was cleaned up and published, with a fresh history, on Wed 23 Dec 2026.
 
+![A flight day plan that says you are 20 minutes behind, then on time again, then saves the whole plan as a calendar file.](docs/demo.svg)
+
 ## Requirements
 
 - Python 3.11 or newer. No third-party packages are needed to run it.
